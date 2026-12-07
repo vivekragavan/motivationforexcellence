@@ -52,7 +52,7 @@ SITES = {
     "rocket-learning": "https://rocketlearning.org/",
     "room-to-read": "https://www.roomtoread.org/",
     "sankara-nethralaya": "https://www.sankaranethralaya.org/",
-    "search-nirman": "https://searchforhealth.ngo/",
+    "search-nirman": "https://nirman.mkcl.org/",
     "society-for-education-action-and-research-in-community-health": "https://searchforhealth.ngo/",
     "society-for-nutrition-education-and-health-action": "https://www.snehamumbai.org/",
     "stem-shiksha-foundation": "https://makerbhavanfoundation.org/",  # Indian partner of Maker Bhavan Foundation
